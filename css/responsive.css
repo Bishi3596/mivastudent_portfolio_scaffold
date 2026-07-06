@@ -1,0 +1,399 @@
+/* ==========================================
+   RESPONSIVE.CSS
+   Mobile • Tablet • Desktop
+========================================== */
+
+/* ==========================
+   LARGE TABLETS (1024px)
+========================== */
+
+@media (max-width:1024px){
+
+.container{
+    width:92%;
+}
+
+.hero{
+    flex-direction:column-reverse;
+    text-align:center;
+    gap:50px;
+    padding:140px 5% 80px;
+}
+
+.hero-text,
+.hero-image{
+    width:100%;
+}
+
+.hero h1{
+    font-size:48px;
+}
+
+.hero-image img{
+    width:350px;
+}
+
+.about-cards,
+.project-grid,
+.projects-grid,
+.stats{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+
+/* ==========================
+   TABLETS (768px)
+========================== */
+
+@media (max-width:768px){
+
+/* Navigation */
+
+.navbar{
+    padding:15px 5%;
+    position:relative;
+}
+
+.menu-btn{
+    display:block;
+    font-size:28px;
+    cursor:pointer;
+    color:#2563eb;
+}
+
+.nav-links{
+
+    position:absolute;
+
+    top:75px;
+
+    left:-100%;
+
+    width:100%;
+
+    background:#fff;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:30px 0;
+
+    transition:.4s ease;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+.nav-links.active{
+    left:0;
+}
+
+.nav-links li{
+    margin:18px 0;
+}
+
+/* Hero */
+
+.hero{
+
+    flex-direction:column-reverse;
+
+    text-align:center;
+
+    padding:120px 5% 60px;
+
+}
+
+.hero h1{
+    font-size:42px;
+}
+
+.hero h2{
+    font-size:24px;
+}
+
+.hero p{
+    font-size:16px;
+}
+
+.hero-buttons{
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.hero-image img{
+    width:300px;
+}
+
+/* About */
+
+.about-cards{
+    grid-template-columns:1fr;
+}
+
+/* Projects */
+
+.project-grid,
+.projects-grid{
+    grid-template-columns:1fr;
+}
+
+/* Planner */
+
+.planner-tools{
+    flex-direction:column;
+}
+
+.filters{
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.stats{
+    grid-template-columns:1fr;
+}
+
+.task{
+    flex-direction:column;
+    align-items:flex-start;
+}
+
+.task-actions{
+    width:100%;
+    justify-content:flex-end;
+}
+
+/* Contact */
+
+.contact-container{
+    flex-direction:column;
+}
+
+.contact-info,
+.contact-form{
+    width:100%;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+}
+
+.socials{
+    justify-content:center;
+}
+
+/* Tables */
+
+table{
+    display:block;
+    overflow-x:auto;
+    white-space:nowrap;
+}
+
+}
+
+
+/* ==========================
+   MOBILE (480px)
+========================== */
+
+@media (max-width:480px){
+
+.logo h2{
+    font-size:28px;
+}
+
+.hero{
+    padding-top:110px;
+}
+
+.hero h1{
+    font-size:34px;
+}
+
+.hero h2{
+    font-size:20px;
+}
+
+.hero p{
+    font-size:15px;
+}
+
+.hero-image img{
+    width:220px;
+}
+
+/* Buttons */
+
+.hero-buttons{
+    flex-direction:column;
+}
+
+.btn,
+.btn-outline{
+    width:100%;
+    text-align:center;
+}
+
+/* Sections */
+
+section{
+    padding:60px 5%;
+}
+
+/* Headings */
+
+h2{
+    font-size:30px;
+}
+
+/* Cards */
+
+.card,
+.project-card,
+.stat-card{
+    padding:20px;
+}
+
+/* Planner */
+
+.planner-form{
+    padding:20px;
+}
+
+.planner-form input,
+.planner-form select,
+.planner-form button{
+    font-size:15px;
+}
+
+.filter{
+    width:100%;
+}
+
+/* Search */
+
+.search-section input,
+#searchTask{
+    width:100%;
+}
+
+/* Task */
+
+.task-actions{
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+/* Footer */
+
+footer p{
+    font-size:14px;
+}
+
+}
+
+
+/* ==========================
+   VERY SMALL DEVICES
+========================== */
+
+@media (max-width:360px){
+
+.hero h1{
+    font-size:28px;
+}
+
+.hero h2{
+    font-size:18px;
+}
+
+.hero p{
+    font-size:14px;
+}
+
+.hero-image img{
+    width:180px;
+}
+
+.logo h2{
+    font-size:24px;
+}
+
+.btn,
+.btn-outline{
+    font-size:15px;
+    padding:12px;
+}
+
+}
+
+
+/* ==========================
+   RESPONSIVE IMAGES
+========================== */
+
+img{
+    max-width:100%;
+    height:auto;
+    display:block;
+}
+
+
+/* ==========================
+   RESPONSIVE VIDEOS
+========================== */
+
+video,
+iframe{
+    width:100%;
+    max-width:100%;
+    height:auto;
+}
+
+
+/* ==========================
+   RESPONSIVE TABLES
+========================== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,
+td{
+    padding:12px;
+    text-align:center;
+}
+
+
+/* ==========================
+   FLEX HELPERS
+========================== */
+
+.flex{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.grid{
+    display:grid;
+    gap:20px;
+}
+
+
+/* ==========================
+   SMOOTH TRANSITIONS
+========================== */
+
+*{
+    transition:all .3s ease;
+}
+

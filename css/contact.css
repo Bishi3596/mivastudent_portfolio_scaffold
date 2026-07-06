@@ -1,0 +1,220 @@
+/* ==========================================
+   CONTACT PAGE STYLES
+========================================== */
+
+.contact-container{
+    width:90%;
+    max-width:1200px;
+    margin:80px auto;
+    display:grid;
+    grid-template-columns:1fr 1.2fr;
+    gap:40px;
+    align-items:start;
+}
+
+/* ==========================
+   CONTACT INFO
+========================== */
+
+.contact-info{
+    background:#2563eb;
+    color:#fff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.contact-info h2{
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+.contact-info .info p{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin:20px 0;
+    font-size:17px;
+}
+
+.contact-info i{
+    font-size:22px;
+}
+
+/* ==========================
+   SOCIAL ICONS
+========================== */
+
+.social-links{
+    margin-top:40px;
+    display:flex;
+    gap:15px;
+}
+
+.social-links a{
+    width:45px;
+    height:45px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:white;
+    color:#2563eb;
+    border-radius:50%;
+    font-size:20px;
+    transition:.3s;
+}
+
+.social-links a:hover{
+    transform:translateY(-6px) rotate(10deg);
+    background:#1d4ed8;
+    color:white;
+}
+
+/* ==========================
+   CONTACT FORM
+========================== */
+
+.contact-form{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.contact-form form{
+    display:flex;
+    flex-direction:column;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:16px;
+    margin-bottom:20px;
+    border:1px solid #d1d5db;
+    border-radius:10px;
+    font-size:16px;
+    font-family:inherit;
+    outline:none;
+    transition:.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 12px rgba(37,99,235,.15);
+}
+
+.contact-form textarea{
+    resize:vertical;
+    min-height:150px;
+}
+
+.contact-form button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:16px;
+    border-radius:10px;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.contact-form button:hover{
+    background:#1d4ed8;
+    transform:translateY(-3px);
+    box-shadow:0 12px 25px rgba(37,99,235,.25);
+}
+
+/* ==========================
+   SUCCESS MESSAGE
+========================== */
+
+#formMessage{
+    margin-top:20px;
+    text-align:center;
+    font-weight:600;
+    color:#16a34a;
+}
+
+/* ==========================
+   ERROR INPUT
+========================== */
+
+.error{
+    border:2px solid #dc2626 !important;
+}
+
+.success{
+    border:2px solid #16a34a !important;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:992px){
+
+.contact-container{
+    grid-template-columns:1fr;
+}
+
+.contact-info,
+.contact-form{
+    width:100%;
+}
+
+}
+
+@media(max-width:768px){
+
+.contact-container{
+    width:95%;
+    margin:60px auto;
+}
+
+.contact-info,
+.contact-form{
+    padding:30px;
+}
+
+.contact-info h2{
+    font-size:28px;
+}
+
+.contact-info .info p{
+    font-size:15px;
+}
+
+.social-links{
+    justify-content:center;
+}
+
+}
+
+@media(max-width:480px){
+
+.contact-info,
+.contact-form{
+    padding:20px;
+}
+
+.contact-info h2{
+    font-size:24px;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form button{
+    font-size:15px;
+}
+
+.social-links a{
+    width:40px;
+    height:40px;
+    font-size:18px;
+}
+
+}
